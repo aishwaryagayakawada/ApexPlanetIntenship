@@ -1,0 +1,70 @@
+/* Background and base settings */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    font-family: "Poppins", sans-serif;
+}
+
+/* Main container */
+.container {
+    width: 80%;
+    max-width: 700px;
+    margin: 40px auto;
+    background: #ffffffdd;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    color: #555;
+    font-size: 18px;
+}
+
+/* Image styling */
+.hero-img {
+    width: 100%;
+    height: 100px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* List styling */
+ul {
+    text-align: left;
+    color: #333;
+    font-size: 17px;
+}
+
+/* Buttons */
+button {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #4a90e2;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Color change button */
+.color-btn {
+    background-color: #ff7f50;
+}
+.color-btn:hover {
+    background-color: #ff5722;
+}
